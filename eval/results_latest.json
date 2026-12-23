@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-23T09:44:55+08:00",
+  "total_cases": 20,
+  "passed": 20,
+  "failed": 0,
+  "pass_rate_pct": 100.0,
+  "elapsed_ms": 4.42,
+  "failures": []
+}

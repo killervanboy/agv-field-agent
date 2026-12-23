@@ -1,0 +1,14 @@
+*.json
+!eval/results_latest.json
+.env
+.env.*
+*.yaml
+*.yml
+!.github/workflows/*.yml
+*.pem
+*.key
+.dsh/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
